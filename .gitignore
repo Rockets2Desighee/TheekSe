@@ -1,0 +1,198 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node / web
+web/node_modules/
+web/.vite/
+web/dist/
+web/.DS_Store
+web/*.local
+web/.env.local
+web/npm-debug.log*
+web/yarn-error.log*
+web/pnpm-error.log*
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.coverage
+htmlcov/
+dist/
+build/
+.cache/
+.venv/
+venv/
+.env
+server/.env
+server/.mypy_cache/
+server/.pytest_cache/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS / misc
+Thumbs.db
+.Spotlight-V100
+.Trashes
+*.tmp
+*.bak
+
+
+
+# -------------------------
+# OS & Editors (macOS, IDEs)
+# -------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+*/.DS_Store
+
+.vscode/
+.idea/
+*.code-workspace
+
+# -------------------------
+# Environment & secrets
+# -------------------------
+.env
+.env.*
+*.env
+*.env.local
+.direnv/
+.envrc
+
+# -------------------------
+# Logs & reports
+# -------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+coverage/
+coverage-*.json
+coverage.xml
+nyc_output/
+reports/
+
+# -------------------------
+# Python (FastAPI server)
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+pip-wheel-*
+pip-log.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.tox/
+.nox/
+.dmypy.json
+.pyre/
+.ipynb_checkpoints/
+.cache/
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+#  Poetry/PDM/UV, ignore their caches too:
+.poetry/
+.pdm-build/
+.pdm-python/
+.uv/
+
+# -------------------------
+# Node / TypeScript / Vite (web)
+# -------------------------
+node_modules/
+web/node_modules/
+web/dist/
+dist/
+build/
+.tmp/
+temp/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# Yarn Berry
+.yarn/*
+!.yarn/patches
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+
+# pnpm store 
+.pnpm-store/
+**/.pnpm-store
+
+# Next/Nuxt/Other (defensive)
+.next/
+.nuxt/
+.svelte-kit/
+
+# -------------------------
+# Project-specific
+# -------------------------
+
+data/
+!data/.gitkeep
+
+server/content/
+!server/content/.gitkeep
+!server/content/README.md
+!server/content/*.schema.json
+!server/content/sample-*.json
+
+server/assets/
+!server/assets/README.md
+
+scripts/dev.sh
+
+*.local
+*.tmp
+*.bak
+*.swp
+*.swo
+*.orig
+
+*.sqlite*
+*.db
+*.tar
+*.tgz
+*.gz
+*.zip
+
+tree.txt

@@ -1,0 +1,118 @@
+/* Base typography (system fonts) */
+:root{
+    --text: #0f172a;           /* slate-900 */
+    --muted: #334155;          /* slate-700 */
+    --border: #e5e7eb;         /* gray-200 */
+    --bg: #f8fafc;             /* slate-50 */
+    --panel: #fafafa;          /* neutral panel */
+  }
+  
+  * { box-sizing: border-box; }
+  
+  html, body, #root {
+    height: 100%;
+  }
+  
+  html {
+    font-size: 16px;           /* keep default legible */
+  }
+  
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+                 /* Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue",
+                 Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+                 sans-serif; */
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  a { color: inherit; text-decoration: underline; }
+  a:hover { opacity: .9; }
+  
+  button, input, textarea {
+    font: inherit;
+  }
+  
+  .input, input[type="text"], input[type="number"], textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #fff;
+  }
+  
+  .btn {
+    padding: 8px 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+  }
+  .btn:disabled { opacity: .6; cursor: not-allowed; }
+  
+  /* Nice <mark> */
+  mark {
+    background: #fff3bf;   /* soft yellow */
+    border-radius: 4px;
+    padding: 0 2px;
+  }
+  
+  /* Utility for sticky rail header */
+  .small-muted { font-size: .8rem; color: #475569; }
+  
+
+
+  /* ---------- ScopeRail (right sidebar) ---------- */
+.scope-rail {
+    border-left: 1px solid #eee;
+    padding: 14px;
+    min-width: 260px;
+    max-width: 320px;
+    /* Let it inherit the app's base font but give it a slight bump */
+    font-size: 0.95rem; /* scales with html { font-size } */
+    line-height: 1.45;
+    color: #0f172a; /* slate-900 */
+    background: transparent;
+  }
+  
+  .scope-rail .title {
+    font-weight: 800;
+    font-size: 1.125rem; /* ~18px if base is 16px */
+    letter-spacing: .2px;
+  }
+  
+  .scope-rail .section-label {
+    margin-top: 14px;
+    font-size: 0.875rem; /* ~14px */
+    color: #475569;      /* slate-600 */
+  }
+  
+  .scope-rail .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  
+  .scope-rail .chip {
+    border: 1px solid #e5e7eb;
+    background: #fff;
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 0.875rem;
+  }
+  
+  .scope-rail .empty {
+    font-size: 0.875rem;
+    color: #94a3b8; /* slate-400 */
+  }
+  
+  /* Optional: tighten the rail a bit on small screens */
+  @media (max-width: 900px) {
+    .scope-rail { min-width: 220px; max-width: 260px; }
+    .scope-rail .title { font-size: 1rem; }
+  }
+  
